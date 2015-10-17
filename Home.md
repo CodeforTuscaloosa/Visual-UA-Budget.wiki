@@ -15,7 +15,6 @@
 * Be sure to make use of the Issues feature on GitHub.
 
 ## Redeployment
-###Steps
 1. Clone the repo, ideally to a server running a LAMP stack.
 2. Change the branding to your own.
 3. Change the data to your own.
