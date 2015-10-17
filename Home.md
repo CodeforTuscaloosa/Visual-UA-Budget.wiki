@@ -6,16 +6,15 @@
 * Data: UA Financial Report - financialaccounting.ua.edu/financialreports/ [pdf files](http://financialaccounting.ua.edu/financialreports/)
 
 ## Development
-### Steps
-1. You'll need to either get access to the server above or host a copy locally.
+* You'll need to either get access to the server above or host a copy locally.
   * Local Development Suggestions
     * Windows: WAMP, XAMPP
     * Linux: LAMP stack
   * Remote Development Suggestions (ssh)
     * puTTy
     * koding.com (cloud IDE)
-2. Branch from the dev branch. Merge to master once it's stable.
-3. Be sure to make use of the Issues feature on GitHub.
+* Branch from the dev branch. Merge to master once it's stable.
+* Be sure to make use of the Issues feature on GitHub.
 
 ## Redeployment
 ###Steps
