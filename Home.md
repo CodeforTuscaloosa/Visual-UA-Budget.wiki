@@ -2,6 +2,8 @@
 
 ## Resources
 * We have a running server at http://107.170.190.138/ -- if you need access to this server, please contact Matthew Leeds.
+* Data: UA Financial Data - open.ua.edu [http://goo.gl/Ibxoza](csv files)
+* Data: UA Financial Report - financialaccounting.ua.edu/financialreports/ [http://financialaccounting.ua.edu/financialreports/](pdffiles)
 
 ## Deployment Guide
 ### Steps
